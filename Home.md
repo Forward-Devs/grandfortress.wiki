@@ -1,1 +1,1 @@
-Welcome to the grandfortress wiki!
+Welcome to the grandfortress wiki
