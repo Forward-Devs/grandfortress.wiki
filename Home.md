@@ -1,4 +1,4 @@
 ¡Bienvenido a la wiki de Grand Fortress!
 
-* Desarrollo
-** Componentes
+* [Desarrollo](#)
+* * [Componentes](#)
