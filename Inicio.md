@@ -1,0 +1,1 @@
+¡Bienvenido al wiki de Grand Fortress!
