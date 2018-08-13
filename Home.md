@@ -1,1 +1,3 @@
-Welcome to the grandfortress wiki
+¡Bienvenido a la wiki de Grand Fortress!
+
+* Desarrollo
