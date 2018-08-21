@@ -4,7 +4,7 @@ User::playerid(name) - **Se remplaza "name" por el nombre de la variable que des
 
 ## Variables
 
-* ORM_ID - ID del ORM del usuario, se puede usar para guardar su información de la siguiente forma: _ orm_save(User::playerid(ORM_ID)); _
+* ORM_ID - ID del ORM del usuario, se puede usar para guardar su información de la siguiente forma: orm_save(User::playerid(ORM_ID)); 
 * id - ID de la cuenta
 * name - Nombre del jugador
 * password - Contraseña del jugador
