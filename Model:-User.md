@@ -26,8 +26,8 @@ User::playerid(name) - **Se remplaza "name" por el nombre de la variable que des
 ## Ejemplo:
 
 
-* CMD:setskin(playerid,params[]) {
-* if(User::playerid(admin))
+* 	CMD:setskin(playerid,params[]) {
+* 	if(User::playerid(admin))
 * 	{
 * 		new target, skinn;
 * 		if(sscanf(params,"id",target, skinn)) return  Sintaxis(playerid, "/setskin <PlayerID> <SkinID>", 3);
