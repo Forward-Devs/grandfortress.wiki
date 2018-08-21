@@ -23,22 +23,3 @@ User::playerid(name) - **Se remplaza "name" por el nombre de la variable que des
 * `developer` - Developer (1= Developer - 0=User)
 * `IsLoggedIn` - El jugador esta conectado (true o false)
 
-## Ejemplo:
-
-
-* 	CMD:setskin(playerid,params[]) {
-* 	if(User::playerid(admin))
-* 	{
-* 		new target, skinn;
-* 		if(sscanf(params,"id",target, skinn)) return  Sintaxis(playerid, "/setskin <PlayerID> <SkinID>", 3);
-* 		SetPlayerSkin(target, skinn);
-* 		User::target(skin) = skinn;
-* 		orm_save(User::target(ORM_ID));
-* 	}
-* 	else
-* 	{
-* 		return SendClientMessage(playerid,0xFFFFFFFF,"Error 401: No estás autorizado.");
-* 	}
-* 	return true;
-* }
-
