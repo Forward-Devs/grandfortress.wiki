@@ -34,9 +34,7 @@ CMD:setskin(playerid,params[]) {
 		SetPlayerSkin(target, skinn);
 		User::target(skin) = skinn;
 		orm_save(User::target(ORM_ID));
-		new string[128];
-		format(string,sizeof(string), "AdminActions: Cambiaste el skin de %s a %d",User::target(name),skinn);
-		SendClientMessage(playerid,0xFFFFFFFF,string);
+
 
 	}
 	else
