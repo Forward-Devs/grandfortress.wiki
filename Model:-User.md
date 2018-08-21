@@ -25,7 +25,7 @@ User::playerid(name) - **Se remplaza "name" por el nombre de la variable que des
 
 ## Ejemplo:
 
-`
+
 CMD:setskin(playerid,params[]) {
 	if(User::playerid(admin))
 	{
@@ -43,4 +43,4 @@ CMD:setskin(playerid,params[]) {
 	}
 	return true;
 }
-`
+
