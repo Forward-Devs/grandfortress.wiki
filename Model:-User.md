@@ -34,8 +34,6 @@ CMD:setskin(playerid,params[]) {
 		SetPlayerSkin(target, skinn);
 		User::target(skin) = skinn;
 		orm_save(User::target(ORM_ID));
-
-
 	}
 	else
 	{
